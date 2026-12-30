@@ -1,6 +1,6 @@
 {
   "name": "edwson-design-system",
-  "version": "1.17.1",
+  "version": "1.17.2",
   "generator": "build-manifest.js",
   "summary": {
     "tokens": 48,
@@ -99,7 +99,7 @@
   },
   "files": {
     "tokens.json": {
-      "sha256": "89ca2048a9484873d6ccaf670bceabc3b12a8f112cd446e17232464499b8abf7",
+      "sha256": "256448721c1f3c320173adad9ca050ceeb51f06daaf844b52d5f32694880d105",
       "bytes": 2027
     },
     "components.json": {

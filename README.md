@@ -18,7 +18,7 @@ This is the runnable backbone behind the "AI-Native Development" section of the
 
 ```
 MCP: 29 tools · 5 resources · 3 prompts     HTTP: 29 REST endpoints · OpenAPI 3.1     Library: createCore()
-65 institutional contracts across 14 domains **+ the Consumer Design System pack: 118 B2C categories across 11 domains** · reads + code-generation + linting + accessibility & compliance audits + flow composition + theme export + a machine-carried agent protocol
+65 institutional contracts across 14 domains **+ the Consumer Design System pack: 143 B2C categories across 12 domains** · reads + code-generation + linting + accessibility & compliance audits + flow composition + theme export + a machine-carried agent protocol
 ```
 
 > **👉 Fastest way to see what this is _for_: `npm run example`.** One plain-English requirement
@@ -141,8 +141,8 @@ failures set `isError: true` instead of masquerading as data.
 **Consumer Design System pack (the second system, same engine)**
 
 The server also carries a bundled snapshot of the author's [Consumer Design System](https://edwson.com/consumer-design-system.html)
-— 118 B2C component categories across 11 domains (commerce, social, media, onboarding, growth, trust & safety, and a
-22-entry AI & Agents domain), each anchored to a public platform guideline (Apple HIG, Material 3, WCAG 2.2,
+— 143 B2C component categories across 12 domains (commerce, social, media, onboarding, growth, trust & safety, and a
+23-entry AI & Agents domain), each anchored to a public platform guideline (Apple HIG, Material 3, WCAG 2.2,
 App Store / Play policy, GDPR, COPPA, FTC). The live contracts at `edwson.com/cds/` are canonical; the snapshot makes
 them deterministic offline.
 
@@ -299,7 +299,7 @@ http.js            zero-dependency HTTP REST API — 29 endpoints + OpenAPI 3.1 
 build-manifest.js  auto-sync engine — hashes contracts -> manifest.json
 tokens.json        token contract (color light/dark, space, radius, type, density)
 components.json    component contracts (purpose, when-to-use/not, props, a11y, regulatory, dataContract)
-consumer.json      the Consumer Design System pack — 118 B2C entries + agentProtocol + bundles + hardRules
+consumer.json      the Consumer Design System pack — 143 B2C entries + agentProtocol + bundles + hardRules
 test.js            dependency-free test — contract shape + manifest sync + full engine behaviour
 test-mcp.js        end-to-end integration test — boots the real MCP server, exercises it via the SDK client
 test-http.js       end-to-end integration test — boots the real HTTP API, hits every endpoint
